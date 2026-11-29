@@ -1,7 +1,7 @@
 # PathPilot AI — Career Development Platform
 
 ## Demo Video
-> **Screen-Recording Walkthrough:** `[Paste your Google Drive or video link here before submitting]`
+> **Screen-Recording Walkthrough:** `[https://drive.google.com/file/d/1EhvMnkJR6-jL2aduNn9rmoZpgwjyJZqI/view?usp=drive_link]`
 
 ## Overview
 PathPilot AI helps students move from career confusion to an actionable learning journey by combining profile intake, career path matching, skill-gap analysis, milestone roadmaps, and portfolio project recommendations.
